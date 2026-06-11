@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Pessoal</title>
+    <link rel="shortcut icon" href="../img/do-utilizador.ico" type="image/x-icon">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/formulario.css">
+</head>
+<body>
+    <header>
+        <figure>
+            <img class="logo" src="../img/WIN_20250402_16_40_12_Pro.jpg" alt="">
+        </figure>
+        <h1>Cabeçalho da página</h1>
+        
+    </header>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Página Principal</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="#">Contatos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <form action="respformulario.html" id="formulario" method="post">
+            <fieldset>
+                <legend>Formulário de Contato</legend>
+                <label for="lbNome">Digite seu nome:</label>
+                <input type="text" id="ipNome" name="ipNome">
+
+                <label for="lbEmail">Digite seu Email:</label>
+                <input type="email" id="ipEmail" name="ipEmail" required>
+
+                <label for="ldDtNascimento">Data de Nascimento</label>
+                <input id="ipDtNascimento" name="ipDtNascimento" type="date" required>
+
+                <label for="lbMensagem">Digite sua Mensagem:</label>
+                <textarea name="taMensagem" id="taMensagem" rows="5"></textarea>
+
+                <label for="lbContato">Motivo do contato:</label>
+                <select name="slMotivo" id="slMotivo">
+                    <option value="Suporte">Suporte</option>
+                    <option value="Vendas">Vendas</option>
+                    <option value="Servicos">Serviços</option>
+                    <option value="Feedback">FeedBack</option>
+                    <option value="Outros">Outros</option>
+                </select>
+                <button onclick="enviardadosForm(event)">Enviar</button>
+            </fieldset>
+        </form><br>
+        <h2 id="resposta"></h2>
+        <p id="pNome"></p>
+        <p id="pEmail"></p>
+        <p id="pData"></p>
+        <p id="pMensagem"></p>
+        <p id="pMotivo"></p>
+        <br>
+
+    </main>
+    
+    <footer>
+        Rodapé da Página
+        <p>Desenvolvido por Kauan Martin Marcolino</p>
+        <p>&copy;2026</p>
+    </footer>
+    <script src="../js/envioForm.js"></script>
+</body>
+</html>
